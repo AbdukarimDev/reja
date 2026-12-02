@@ -3,36 +3,430 @@
   height: 100%;
   position: relative;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   justify-content: center;
   background: #e5e5e5;
 }
-.main_frame {
+.frame .main_frame {
   position: relative;
   width: 1440px;
   height: 1312px;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
-  margin-top: center;
+  margin-top: 2px;
 }
 
-.main_frame .mid {
+.main_frame .left_frame {
   position: relative;
-  width: 1440px;
-  height: 1312px;
+  width: 305px;
+  height: 1315px;
+  background-color: white;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  margin-top: center;
 }
 
-.main_frame .right {
+.main_frame .midd_frame {
   position: relative;
-  width: 1440px;
-  height: 1312px;
+  width: 970px;
+  height: 1259px;
+  margin-left: 30px;
+  margin-right: 27px;
+  display: flex;
+  background-color: #e5e5e5;
+}
+
+.right_frame {
+  position: relative;
+  width: 108px;
+  height: 1315px;
+  margin-left: 30px;
+  margin-right: 27px;
   display: flex;
   flex-direction: column;
+  background-color: white;
   align-items: center;
-  margin-top: center;
+}
+
+.main_frame .left_1 {
+  position: relative;
+  width: 228px;
+  height: 267px;
+  margin-top: 50px;
+  margin-left: 37px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+
+  align-items: center;
+}
+
+.marginer {
+  position: relative;
+  width: 220px;
+  height: 0px;
+  margin-left: 40px;
+  margin-bottom: 25px;
+  margin-top: 39px;
+  border: 1.5px solid #f0f0f6;
+}
+
+.main_frame .left_2 {
+  position: relative;
+  width: 227px;
+  height: 126px;
+  margin-left: 40px;
+}
+
+.main_frame .left_frame .left_3 {
+  position: relative;
+  width: 220px;
+  height: 153px;
+  margin-left: 45px;
+  margin-top: 25px;
+}
+
+.main_frame .left_frame .left_4 {
+  position: relative;
+  width: 220px;
+  height: 153px;
+  margin-left: 45px;
+  margin-top: 25px;
+
+  margin-bottom: 10px;
+}
+
+.main_frame .left_frame .left_5 {
+  position: relative;
+  width: 200px;
+  height: 153px;
+  margin-left: 45px;
+  margin-top: 25px;
+
+  padding-top: 25px;
+}
+
+.main_frame .left_1 .left_1-1 {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  width: 156.16px;
+  height: 142.53px;
+  margin-bottom: 29.46px;
+}
+
+.info p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: #2b2b2b;
+}
+
+.info b {
+  background: #ffb400;
+  font-weight: normal;
+  padding: 3px 5px;
+}
+
+.green {
+  color: #7ab648;
+}
+h4 {
+  font-size: 18px;
+  font-weight: 500;
+  color: #2b2b2b;
+  margin: 0 0 18px;
+}
+
+.skill {
+  margin-bottom: 5px;
+  color: #777;
+  font-size: 15px;
+}
+
+.skill p {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 8px;
+}
+
+.line {
+  height: 9px;
+  border: 1px solid #ffb400;
+  border-radius: 10px;
+  padding: 2px;
+}
+
+.line div {
+  height: 100%;
+  background: #ffb400;
+  border-radius: 10px;
+}
+.extra {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.extra li {
+  position: relative;
+  padding-left: 48px;
+  margin-bottom: 18px;
+  color: #777;
+  font-size: 10px;
+}
+
+/* birinchi kvadrat */
+.extra li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 12px;
+  height: 14px;
+  border: 2px solid #ffb400;
+}
+
+.extra li::after {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 9px;
+  width: 10px;
+  height: 14px;
+  border: 2px solid #ffb400;
+  background: white;
+}
+
+/* ===== BUTUN O'RTA QISM ===== */
+.mid {
+  flex: 1;
+  padding-top: 20px;
+  margin: 24px;
+}
+
+/* ===== HERO ===== */
+.hero {
+  position: relative;
+  height: 364px;
+  background: white;
+  padding: 77px 0 0 45px;
+  overflow: hidden;
+}
+
+.hero h1 {
+  width: 330px;
+  margin: 0 0 13px;
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 46px;
+}
+
+.hero_text {
+  width: 316px;
+  margin: 0 0 30px;
+  font-size: 13px;
+  line-height: 19px;
+  color: #777;
+}
+
+.hire {
+  display: inline-block;
+  width: 122px;
+  height: 40px;
+  line-height: 40px;
+  text-align: center;
+  background: #ffb400;
+  color: #2b2b2b;
+  font-size: 13px;
+  text-decoration: none;
+  border-radius: 3px;
+}
+
+.hero_img {
+  position: absolute;
+  right: 60px;
+  bottom: 0;
+  height: 347px;
+}
+
+/* rangli kichik figuralar */
+.fig {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  border: 2px solid;
+}
+.f1 {
+  left: 30px;
+  top: 30px;
+  border-color: #ffb400;
+  border-radius: 50%;
+}
+.f2 {
+  left: 412px;
+  top: 47px;
+  border-color: #3cf03c;
+  border-radius: 50%;
+}
+.f3 {
+  left: 712px;
+  top: 62px;
+  border-color: #ffb400;
+  transform: rotate(30deg);
+}
+.f4 {
+  left: 298px;
+  top: 265px;
+  border-color: #3d5afe;
+  transform: rotate(30deg);
+}
+.f5 {
+  left: 442px;
+  top: 300px;
+  border-color: #ffb400;
+  border-radius: 50%;
+}
+.f6 {
+  left: 68px;
+  top: 333px;
+  border-color: #3cf03c;
+  border-radius: 50%;
+}
+
+/* ===== MY SERVICES ===== */
+.services_title {
+  margin: 165px 0 20px;
+  text-align: center;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.services_text {
+  width: 350px;
+  margin: 0 auto 37px;
+  text-align: center;
+  font-size: 12px;
+  line-height: 19px;
+  color: #777;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+.service {
+  height: 181px;
+  padding-top: 18px;
+  background: white;
+  text-align: center;
+}
+
+.service img {
+  height: 60px;
+}
+
+.service h5 {
+  margin: 22px 0 12px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.service p {
+  margin: 0;
+  padding: 0 22px;
+  font-size: 12px;
+  line-height: 19px;
+  color: #777;
+}
+
+/* oxirgi karta (ikonkasiz) */
+.service.last {
+  padding-top: 26px;
+}
+.service.last h5 {
+  margin: 0 0 17px;
+}
+.service.last a {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 10px;
+  font-weight: 700;
+  color: #ffb400;
+  text-decoration: none;
+}
+
+.right {
+  width: 93px;
+  background: white;
+  text-align: center;
+  padding-top: 40px;
+}
+
+/* tepadagi oy/quyosh belgisi */
+.theme {
+  height: 32px;
+  margin-bottom: 150px;
+}
+
+/* dumaloq tugmalar */
+.menu_btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin: 0 auto 36px;
+  border-radius: 50%;
+  background: #f0f0f6;
+}
+
+.menu_btn img {
+  width: 14px;
+}
+
+/* tanlangan (Home) tugma sariq */
+.menu_btn.active {
+  background: #ffb400;
+}
+
+/* tooltip: qora quticha */
+.menu_btn::after {
+  content: attr(data-tip);
+  position: absolute;
+  bottom: 44px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 4px 10px;
+  background: #2b2b2b;
+  color: white;
+  font-size: 11px;
+  border-radius: 4px;
+  opacity: 0;
+}
+
+/* tooltip pastidagi kichik uchburchak */
+.menu_btn::before {
+  content: "";
+  position: absolute;
+  bottom: 38px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 6px solid transparent;
+  border-top-color: #2b2b2b;
+  border-bottom: 0;
+  opacity: 0;
+}
+
+/* sichqoncha ustiga kelganda va tanlangan tugmada ko'rinadi */
+.menu_btn:hover::after,
+.menu_btn:hover::before,
+.menu_btn.active::after,
+.menu_btn.active::before {
+  opacity: 1;
 }

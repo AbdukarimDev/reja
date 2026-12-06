@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-// console.log("train task ishga tushdi");
-=======
 console.log("Jack Ma maslahatlari");
 const list = [
     "yaxshi talaba bo'ling", // 0-20
@@ -19,10 +16,8 @@ async function maslahatBering(a, ) {
     else if(a <40 && a <= 50) return list[3];
     else if(a <50 && a <= 60) return list[4];
     else {
-        return new Promise((resolve, reject) => {
-            setTimeout(() => {
+        return new Promise((resolve, reject) => {q
             resolve(list[5]);
-            },5000);
         })
         // return list[5];
         // setTimeout(function () {
@@ -33,7 +28,6 @@ async function maslahatBering(a, ) {
 
 }
 
-// call via then/catch
 // console.log("passed here 0");
 // maslahatBering(65)
 // .then((data) => {
@@ -51,15 +45,17 @@ async function maslahatBering(a, ) {
 // });
 // console.log("passed here 1"); 
 
-// async function run() {
-//     let javob = await maslahatBering(70);
-//     console.log(javob);
-//     javob = await maslahatBering(31);
-//     console.log(javob);
-//     javob = await maslahatBering(45);
-//     console.log(javob);
-//     javob = await maslahatBering(55);
-//     console.log(javob);
-// }
-// run();
->>>>>>> d27b710 (feat: train callback asyn functions)
+async function run() {
+    let javob = await maslahatBering(20);
+    console.log(javob);
+    javob = await maslahatBering(31);
+    console.log(javob);
+    javob = await maslahatBering(45);
+    console.log(javob);
+    javob = await maslahatBering(55);
+    console.log(javob);
+    javob = await maslahatBering(65);
+    console.log(javob);
+
+}
+run();

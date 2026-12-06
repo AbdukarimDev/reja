@@ -1,36 +1,37 @@
-const express = require("express");
 const http = require("http");
-const path = require("path");
-const user = require("./database/user.json");
+const mongodb = require("mongodb");
 
-const app = express();
-const PORT = 3001;
+let db;
+const connectionString = 
+   "mongodb+srv://alexnewgmail_db_user:Galaxy.9833@cluster0.vkyckkx.mongodb.net/"
 
-app.use(express.static(path.join(__dirname, "public")));
-app.use(express.json());
-app.use(express.urlencoded({ extended: true }));
+mongodb.connect(
+    connectionString, 
+    {
+    useNewUrlParser: true, 
+    useUnifiedTopology: true,
+}, 
+(err, client) => {
+    if(err) console.log("ERROR on connection MongoDB");
+    else {
+        console.log("MongoDB connection succeed");
+        module.exports = client;
 
-app.set("views", path.join(__dirname, "views"));
-app.set("view engine", "ejs");
+        const app = require ("./app");
+        const server = http.createServer(app);
+        let PORT = 3000;
+        server.listen(PORT, function () {
+         console.log(
+        `The server is running successfully on port: ${PORT}, http://localhost:3000`
+      );
+   });
+  }
+ }
+);
 
-app.get("/", (req, res) => {
-  res.render("index");
-});
 
-app.get("/gift", (req, res) => {
-  res.render("gift");
-});
 
-app.get("/author", (req, res) => {
-  res.render("author", { user });
-});
 
-app.post("/create-item", (req, res) => {
-  res.status(501).send("Bu funksiya hali yozilmagan");
-});
 
-const server = http.createServer(app);
 
-server.listen(PORT, () => {
-  console.log(`Server ishlayapti: http://localhost:${PORT}`);
-});
+

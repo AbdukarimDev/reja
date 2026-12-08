@@ -1,6 +1,6 @@
 console.log("Fronend ishga tushdi");
 
-function itemTemplate(data) {
+function itemTemplate(item) {
     return `<li class="list-group-item list-group-item-info d-flex align-items-center justify-content-between">
     <span class="item-text">${item.reja}</span>
     <div>
@@ -32,7 +32,7 @@ document
         .getElementById("item-list")
         .insertAdjacentHTML("beforeend", itemTemplate(response.data))
        createField.value = "";
-       createField.focus():
+       createField.focus();
     })
     .catch((err) => {
         console.log("Iltimos qaytadan harakat qiling!")

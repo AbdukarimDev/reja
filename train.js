@@ -1,63 +1,82 @@
+function checkContent(word1, word2) {
+  // function creating
 
-class Shop {
-    constructor(non, lagmon, cola) {
-        this.non = non;
-        this.lagmon = lagmon; this.cola = cola;
-    }
+  word1 = word1.toLowerCase(); // Katta va kichik harflarni bir xil holatda kichik holatga o'zgartiramiz
+  word2 = word2.toLowerCase();
 
-    //  avval qoldiq ko'rish qismimiz
-    stock() {
-        const now = new Date();
-        const soat = now.getHours();
-        const daqiqa = now.getMinutes();
+  if (word1.length !== word2.length) {
+    return false; // stringlar faqat uzunligini solishtiramiz!!
+  }
 
-        console.log(`Hozir ${soat}:${daqiqa} da ${this.non} ta non, ${this.lagmon} ta lagmon va ${this.cola} ta cola mavjud!`);
-    }
+  for (let i = 0; i < word1.length; i++) {
+                                                    // for loop
+    let index = word2.indexOf(word1[i]);        // bu qator orqali esa word2 ichidan word1 dagi harfni qidiradi
 
-    //  bu yerda mahsulot sotish
- sell(mahsulot, soni) {
-        const now = new Date();
-        const soat = now.getHours();
-        const daqiqa = now.getMinutes();
+    if (index === -1) {
+      return false;                          
+    }                                 //yuqoridagi index qatorinig davomi ya'ni harf topilmasa return false qaytarsin
 
-        if (mahsulot === "non") {
-            this.non = this.non - soni;
-        } else if (mahsulot === "lagmon") {
-            this.lagmon = this.lagmon - soni;
-        } else if (mahsulot === "cola") {
-            this.cola = this.cola - soni;
-        }
+    word2 = word2.slice(0, index) + word2.slice(index + 1);
+  }                      // bu esa topilgan harfni o'chiradi yani yana qayta qidirganda vaqt ketmasligi uchun. 
 
-        console.log(`Sotish vaqti: ${soat}:${daqiqa}`);
-    }
-receive(mahsulot, soni) {  // endi mahsulotni qabul qilamiz
-        const now = new Date();
-        const soat = now.getHours();
-        const daqiqa = now.getMinutes();
+  return true;          // barcha shartlarga to'g'ri kelsa true qaytarsin. 
+}
 
-        if (mahsulot === "non") {
-            this.non = this.non + soni;
-        } else if (mahsulot === "lagmon") {
-            this.lagmon = this.lagmon + soni;
-        } else if (mahsulot === "cola") {
-            this.cola = this.cola + soni;
-        }
+console.log(checkContent("mitgroup", "gmtiprou"));
 
-        console.log(`Qabul qilish vaqti: ${soat}:${daqiqa}`);
-    };
-};
-const shop = new Shop(4, 5, 2); 
+// class Shop {
+//     constructor(non, lagmon, cola) {
+//         this.non = non;
+//         this.lagmon = lagmon; this.cola = cola;
+//     }
 
+//     //  avval qoldiq ko'rish qismimiz
+//     stock() {
+//         const now = new Date();
+//         const soat = now.getHours();
+//         const daqiqa = now.getMinutes();
 
-shop.stock(); 
-shop.sell("non", 3);
-shop.receive("cola", 4);
-shop.stock();
+//         console.log(`Hozir ${soat}:${daqiqa} da ${this.non} ta non, ${this.lagmon} ta lagmon va ${this.cola} ta cola mavjud!`);
+//     }
 
+//     //  bu yerda mahsulot sotish
+//  sell(mahsulot, soni) {
+//         const now = new Date();
+//         const soat = now.getHours();
+//         const daqiqa = now.getMinutes();
 
+//         if (mahsulot === "non") {
+//             this.non = this.non - soni;
+//         } else if (mahsulot === "lagmon") {
+//             this.lagmon = this.lagmon - soni;
+//         } else if (mahsulot === "cola") {
+//             this.cola = this.cola - soni;
+//         }
 
+//         console.log(`Sotish vaqti: ${soat}:${daqiqa}`);
+//     }
+// receive(mahsulot, soni) {  // endi mahsulotni qabul qilamiz
+//         const now = new Date();
+//         const soat = now.getHours();
+//         const daqiqa = now.getMinutes();
 
+//         if (mahsulot === "non") {
+//             this.non = this.non + soni;
+//         } else if (mahsulot === "lagmon") {
+//             this.lagmon = this.lagmon + soni;
+//         } else if (mahsulot === "cola") {
+//             this.cola = this.cola + soni;
+//         }
 
+//         console.log(`Qabul qilish vaqti: ${soat}:${daqiqa}`);
+//     };
+// };
+// const shop = new Shop(4, 5, 2);
+
+// shop.stock();
+// shop.sell("non", 3);
+// shop.receive("cola", 4);
+// shop.stock();
 
 // -------------------------------------
 // console.log("Jack Ma maslahatlari");
@@ -80,13 +99,13 @@ shop.stock();
 //     else {
 //         return new Promise((resolve, reject) => {q
 //             resolve(list[5]);
-        // })
-        // return list[5];
-        // setTimeout(function () {
-        //   callback(null, list[5]);
-        // })
-        
-    // }
+// })
+// return list[5];
+// setTimeout(function () {
+//   callback(null, list[5]);
+// })
+
+// }
 
 // }
 
@@ -105,7 +124,7 @@ shop.stock();
 //         console.log("javob:", data);
 //     }
 // });
-// console.log("passed here 1"); 
+// console.log("passed here 1");
 
 // async function run() {
 //     let javob = await maslahatBering(20);
